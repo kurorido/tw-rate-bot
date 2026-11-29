@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "rates": [
     {
       "currency": "USD",
@@ -12,10 +12,10 @@
     {
       "currency": "HKD",
       "currencyZhTw": "港幣",
-      "cashBuying": "4.052",
-      "cashSelling": "4.256",
-      "sightBuying": "4.173",
-      "sightSelling": "4.243"
+      "cashBuying": "4.051",
+      "cashSelling": "4.255",
+      "sightBuying": "4.172",
+      "sightSelling": "4.242"
     },
     {
       "currency": "GBP",
@@ -28,10 +28,10 @@
     {
       "currency": "AUD",
       "currencyZhTw": "澳幣",
-      "cashBuying": "21.51",
-      "cashSelling": "22.29",
-      "sightBuying": "21.725",
-      "sightSelling": "22.07"
+      "cashBuying": "21.52",
+      "cashSelling": "22.3",
+      "sightBuying": "21.735",
+      "sightSelling": "22.08"
     },
     {
       "currency": "CAD",
@@ -52,10 +52,10 @@
     {
       "currency": "CHF",
       "currencyZhTw": "瑞士法郎",
-      "cashBuying": "38.56",
-      "cashSelling": "39.76",
-      "sightBuying": "39.17",
-      "sightSelling": "39.56"
+      "cashBuying": "38.59",
+      "cashSelling": "39.79",
+      "sightBuying": "39.2",
+      "sightSelling": "39.59"
     },
     {
       "currency": "JPY",
@@ -124,8 +124,8 @@
     {
       "currency": "KRW",
       "currencyZhTw": "韓元",
-      "cashBuying": "0.02296",
-      "cashSelling": "0.02686",
+      "cashBuying": "0.02297",
+      "cashSelling": "0.02687",
       "sightBuying": "-",
       "sightSelling": "-"
     },
