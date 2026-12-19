@@ -1,156 +1,156 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "rates": [
     {
       "currency": "USD",
       "currencyZhTw": "美金",
-      "cashBuying": "32.745",
-      "cashSelling": "33.415",
-      "sightBuying": "33.095",
-      "sightSelling": "33.195"
+      "cashBuying": "32.7",
+      "cashSelling": "33.37",
+      "sightBuying": "33.025",
+      "sightSelling": "33.175"
     },
     {
       "currency": "HKD",
       "currencyZhTw": "港幣",
-      "cashBuying": "4.074",
-      "cashSelling": "4.278",
-      "sightBuying": "4.2",
+      "cashBuying": "4.069",
+      "cashSelling": "4.273",
+      "sightBuying": "4.19",
       "sightSelling": "4.26"
     },
     {
       "currency": "GBP",
       "currencyZhTw": "英鎊",
-      "cashBuying": "41.22",
-      "cashSelling": "43.34",
-      "sightBuying": "42.23",
-      "sightSelling": "42.63"
+      "cashBuying": "41.09",
+      "cashSelling": "43.21",
+      "sightBuying": "41.985",
+      "sightSelling": "42.615"
     },
     {
       "currency": "AUD",
       "currencyZhTw": "澳幣",
-      "cashBuying": "21.05",
-      "cashSelling": "21.83",
-      "sightBuying": "21.34",
-      "sightSelling": "21.54"
+      "cashBuying": "21",
+      "cashSelling": "21.78",
+      "sightBuying": "21.215",
+      "sightSelling": "21.56"
     },
     {
       "currency": "CAD",
       "currencyZhTw": "加拿大幣",
-      "cashBuying": "22.5",
-      "cashSelling": "23.41",
-      "sightBuying": "22.9",
-      "sightSelling": "23.1"
+      "cashBuying": "22.46",
+      "cashSelling": "23.37",
+      "sightBuying": "22.79",
+      "sightSelling": "23.12"
     },
     {
       "currency": "SGD",
       "currencyZhTw": "新加坡幣",
-      "cashBuying": "24.91",
-      "cashSelling": "25.82",
-      "sightBuying": "25.4",
-      "sightSelling": "25.58"
+      "cashBuying": "24.83",
+      "cashSelling": "25.74",
+      "sightBuying": "25.3",
+      "sightSelling": "25.52"
     },
     {
       "currency": "CHF",
       "currencyZhTw": "瑞士法郎",
-      "cashBuying": "37.46",
-      "cashSelling": "38.66",
-      "sightBuying": "38.14",
-      "sightSelling": "38.39"
+      "cashBuying": "37.27",
+      "cashSelling": "38.47",
+      "sightBuying": "37.88",
+      "sightSelling": "38.27"
     },
     {
       "currency": "JPY",
       "currencyZhTw": "日圓",
-      "cashBuying": "0.1967",
-      "cashSelling": "0.2095",
-      "sightBuying": "0.204",
-      "sightSelling": "0.208"
+      "cashBuying": "0.1954",
+      "cashSelling": "0.2082",
+      "sightBuying": "0.2022",
+      "sightSelling": "0.2072"
     },
     {
       "currency": "ZAR",
       "currencyZhTw": "南非幣",
       "cashBuying": "-",
       "cashSelling": "-",
-      "sightBuying": "1.834",
-      "sightSelling": "1.914"
+      "sightBuying": "1.823",
+      "sightSelling": "1.913"
     },
     {
       "currency": "SEK",
       "currencyZhTw": "瑞典幣",
       "cashBuying": "-",
       "cashSelling": "-",
-      "sightBuying": "3.1",
-      "sightSelling": "3.2"
+      "sightBuying": "3.09",
+      "sightSelling": "3.21"
     },
     {
       "currency": "NZD",
       "currencyZhTw": "紐元",
-      "cashBuying": "17.29",
-      "cashSelling": "18.14",
-      "sightBuying": "17.67",
-      "sightSelling": "17.87"
+      "cashBuying": "17.23",
+      "cashSelling": "18.08",
+      "sightBuying": "17.56",
+      "sightSelling": "17.86"
     },
     {
       "currency": "THB",
       "currencyZhTw": "泰幣",
-      "cashBuying": "0.8423",
-      "cashSelling": "1.0323",
-      "sightBuying": "0.9557",
-      "sightSelling": "0.9957"
+      "cashBuying": "0.8381",
+      "cashSelling": "1.0281",
+      "sightBuying": "0.9485",
+      "sightSelling": "0.9945"
     },
     {
       "currency": "PHP",
       "currencyZhTw": "菲國比索",
-      "cashBuying": "0.451",
-      "cashSelling": "0.583",
+      "cashBuying": "0.4506",
+      "cashSelling": "0.5826",
       "sightBuying": "-",
       "sightSelling": "-"
     },
     {
       "currency": "IDR",
       "currencyZhTw": "印尼幣",
-      "cashBuying": "0.00143",
-      "cashSelling": "0.00213",
+      "cashBuying": "0.00138",
+      "cashSelling": "0.00208",
       "sightBuying": "-",
       "sightSelling": "-"
     },
     {
       "currency": "EUR",
       "currencyZhTw": "歐元",
-      "cashBuying": "34.76",
-      "cashSelling": "36.1",
-      "sightBuying": "35.38",
-      "sightSelling": "35.78"
+      "cashBuying": "34.5",
+      "cashSelling": "35.84",
+      "sightBuying": "35.015",
+      "sightSelling": "35.615"
     },
     {
       "currency": "KRW",
       "currencyZhTw": "韓元",
-      "cashBuying": "0.02296",
-      "cashSelling": "0.02686",
+      "cashBuying": "0.02288",
+      "cashSelling": "0.02678",
       "sightBuying": "-",
       "sightSelling": "-"
     },
     {
       "currency": "VND",
       "currencyZhTw": "越南盾",
-      "cashBuying": "0.00105",
-      "cashSelling": "0.00146",
+      "cashBuying": "0.00103",
+      "cashSelling": "0.00144",
       "sightBuying": "-",
       "sightSelling": "-"
     },
     {
       "currency": "MYR",
       "currencyZhTw": "馬來幣",
-      "cashBuying": "6.909",
-      "cashSelling": "8.434",
+      "cashBuying": "6.882",
+      "cashSelling": "8.407",
       "sightBuying": "-",
       "sightSelling": "-"
     },
     {
       "currency": "CNY",
       "currencyZhTw": "人民幣",
-      "cashBuying": "4.841",
-      "cashSelling": "5.003",
-      "sightBuying": "4.913",
+      "cashBuying": "4.836",
+      "cashSelling": "4.998",
+      "sightBuying": "4.903",
       "sightSelling": "4.963"
     }
   ]
