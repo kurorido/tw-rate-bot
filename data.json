@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "rates": [
     {
       "currency": "USD",
@@ -44,10 +44,10 @@
     {
       "currency": "SGD",
       "currencyZhTw": "新加坡幣",
-      "cashBuying": "24.87",
-      "cashSelling": "25.78",
-      "sightBuying": "25.34",
-      "sightSelling": "25.56"
+      "cashBuying": "24.86",
+      "cashSelling": "25.77",
+      "sightBuying": "25.33",
+      "sightSelling": "25.55"
     },
     {
       "currency": "CHF",
