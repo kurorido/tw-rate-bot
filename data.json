@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "rates": [
     {
       "currency": "USD",
@@ -100,8 +100,8 @@
     {
       "currency": "PHP",
       "currencyZhTw": "菲國比索",
-      "cashBuying": "0.4485",
-      "cashSelling": "0.5805",
+      "cashBuying": "0.4491",
+      "cashSelling": "0.5811",
       "sightBuying": "-",
       "sightSelling": "-"
     },
@@ -124,8 +124,8 @@
     {
       "currency": "KRW",
       "currencyZhTw": "韓元",
-      "cashBuying": "0.02313",
-      "cashSelling": "0.02703",
+      "cashBuying": "0.02314",
+      "cashSelling": "0.02704",
       "sightBuying": "-",
       "sightSelling": "-"
     },
